@@ -1,0 +1,14 @@
+# Sanal ortam
+.venv/
+
+# Python önbelleği
+__pycache__/
+*.pyc
+
+# Üretilen dosyalar (herkes kendi bilgisayarında yeniden üretebilir)
+sonuclar/
+veri/sentetik_*.csv
+veri/gizli_kural.json
+
+# Gerçek anket verisi (etik kurul onayından önce yüklemeyin)
+veri/anket_*.csv

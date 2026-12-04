@@ -1,0 +1,5 @@
+frame_id,clahe__entropy,gamma__entropy,he__entropy,linear__entropy,percentile__entropy
+k001,7.5,6.8,7.9,5.0,6.5
+k002,7.4,6.9,7.9,5.3,6.6
+k003,7.6,6.1,7.8,4.2,6.9
+k004,7.2,7.0,7.9,6.1,6.8
